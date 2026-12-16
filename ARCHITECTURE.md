@@ -254,8 +254,3 @@ Work on SQL analytics, test the complete application, deploy it using Render, an
 
 ## 16. Project current stage 
 Month-1 - implemented the beautifulsoup for the scraping the website materials,created a chromadb using the SentenceTransformer module,for the retrival of vecotrs i have use the same module,scrapped data is stored in the jsonl file,chunking data is stored in the jsonl,just implemented a rag system of a frontend part
-
-
-
-
-
